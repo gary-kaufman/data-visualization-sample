@@ -1,0 +1,11 @@
+[project]
+name = "data-visualization-sample"
+version = "0.1.0"
+description = "Script to create a simple graph"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "pandas>=3.1.2",
+    "pandas-stubs~=3.1.2",
+]
