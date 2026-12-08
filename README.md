@@ -9,4 +9,4 @@ This is a short script I used to create a simple graph with `pandas` and `matplo
 
 ## Example Output
 
-![Example Output Picture](data\output.png)
+![Example Output Picture](output.png)
